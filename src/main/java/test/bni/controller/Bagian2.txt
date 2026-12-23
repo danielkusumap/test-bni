@@ -1,0 +1,17 @@
+Pseudocode bagian 2
+
+function cariPasanganAngka(arr: List integer, target: Integer)
+    seen = map kosong (key: int, value: int)  // key: angka, value: indeks
+    for loop i = 0 ... arr.size - 1:
+        angka = arr[i]
+        pasangan = target - angka
+
+        if pasangan ada di seen then
+            return (indeks ke-seen[pasangan] dan ke-i)
+        end if
+
+        seen[angka] = i
+    end for
+
+    return "N/A"
+end function
